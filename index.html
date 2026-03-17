@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam KevinCH </title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- 🔥 FAVICON (tarjeta desde internet) -->
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/633/633611.png" type="image/png">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- 🟣 NAVBAR -->
+<nav class="navbar">
+    <div class="nav-container">
+        <h1 class="logo">💳 Ceron Hernandez Kevin</h1>
+
+        </ul>
+    </div>
+</nav>
+
+<div class="container">
+
+    <!-- TARJETA -->
+    <div class="card-container">
+        <div class="card-wrapper" id="card-wrapper">
+
+            <!-- FRONT -->
+            <div class="card-face card-front">
+                <div class="chip"></div>
+                <div class="card-logo">VISA</div>
+
+                <div class="card-number" id="display-number">
+                    #### #### #### ####
+                </div>
+
+                <div class="card-details">
+                    <div>
+                        <span class="label">Titular de la tarjeta</span>
+                        <span class="info" id="display-name"> Nombre</span>
+                    </div>
+                    <div>
+                        <span class="label">Fecha</span>
+                        <span class="info" id="display-date">MM/YY</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BACK -->
+            <div class="card-face card-back">
+                <div class="magnetic-strip"></div>
+
+                <div class="signature-area">
+                    <span id="display-signature"></span>
+                </div>
+
+                <div class="cvv-area">
+                    <span class="label">CVV</span>
+                    <div class="cvv-box" id="display-cvv">***</div>
+                </div>
+
+                <div class="card-logo back-logo">VISA</div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- FORM -->
+    <form class="checkout-form">
+        <h2>Detalles de pago</h2>
+
+        <div class="input-group">
+            <label>Número de tarjeta</label>
+            <input type="text" id="input-number" maxlength="19" placeholder="1234 5678 1234 5678">
+        </div>
+
+        <div class="input-group">
+            <label>Titular de la tarjeta</label>
+            <input type="text" id="input-name" maxlength="24" placeholder="John Doe">
+        </div>
+
+        <div class="row">
+            <div class="input-group">
+                <label>Fecha</label>
+                <div class="date-inputs">
+                    <select id="input-month">
+                        <option value="" disabled selected>Mes</option>
+                        <option>01</option><option>02</option><option>03</option>
+                        <option>04</option><option>05</option><option>06</option>
+                        <option>07</option><option>08</option><option>09</option>
+                        <option>10</option><option>11</option><option>12</option>
+                    </select>
+
+                    <select id="input-year">
+                        <option value="" disabled selected>Año</option>
+                        <option>26</option><option>27</option><option>28</option>
+                        <option>29</option><option>30</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label>CVV</label>
+                <input type="password" id="input-cvv" maxlength="3" placeholder="123">
+            </div>
+        </div>
+
+        <button type="button" class="pay-btn">Pay Now</button>
+    </form>
+
+</div>
+
+<!-- 🟣 FOOTER -->
+<footer class="footer">
+    <p>Desarrollado por <strong>Kevin Ceron Hernandez</strong> 💻</p>
+    <p>© 2026 - EXAM TEM2 22200719</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
